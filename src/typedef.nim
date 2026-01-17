@@ -23,19 +23,6 @@ type
         normal*: Vector3
         d*, x*, y*, z*: float32
 
-proc `+`*(a,b: Vector2): Vector2 =
-    return Vector2(x: a.x + b.x, y: a.y + b.y)
-proc `-`*(a,b: Vector2): Vector2 =
-    return Vector2(x: a.x - b.x, y: a.y - b.y)
-proc `*`*(a,b: Vector2): Vector2 =
-    return Vector2(x: a.x * b.x, y: a.y * b.y)
-proc `*`*(a: Vector2, b: float32): Vector2 =
-    return Vector2(x: a.x * b, y: a.y * b)
-proc `/`*(a,b: Vector2): Vector2 =
-    return Vector2(x: a.x / b.x, y: a.y / b.y)
-proc `/`*(a: Vector2, b: float32): Vector2 =
-    return Vector2(x: a.x / b, y: a.y / b)
-
 proc `+`*(a,b: Vector3): Vector3 =
     return Vector3(x: a.x + b.x, y: a.y + b.y, z: a.z + b.z)
 proc `-`*(a,b: Vector3): Vector3 =
